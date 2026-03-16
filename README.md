@@ -6,9 +6,7 @@ Technology: Java Programming
 
 + Project Overview
 
-This project is a Java-based ty tool that provides functionality for packing
-multiple files into a g them back with all metadata
-preserved.
+This project is a Java-based file utility tool that provides functionality for packing multiple files into a single archive and unpacking them back with all metadata preserved.
 
 + Key Features
 
